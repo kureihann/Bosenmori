@@ -1,0 +1,5 @@
+function Hellobshe(str) 
+   print(tostring(str)) 
+end
+
+Hellobshe("print") 
